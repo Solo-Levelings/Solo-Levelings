@@ -16,6 +16,7 @@ Software Engineer with an M.Sc. in Computer Science and hands-on experience desi
 ### 🚀 Featured Work & Projects
 - **[OrcaSlicer](https://github.com/SoftFever/OrcaSlicer) (Open-Source C++ Contributions):** Resolved complex 3D geometry and mesh bugs, implemented feature enhancements, and authored unit tests across STL slicing workflows[cite: 1].
 - **[Triangle-to-scene](https://github.com/Solo-Levelings/Triangle-to-scene) / 3D Mesh Processing Pipeline:** Engineered a C++ geometric pipeline for STL parsing, surface normal calculation, topology validation, spatial transformations, and AABB generation alongside an interactive OpenGL camera controller[cite: 1].
+- **[TPU Pixel Predictor](https://github.com/Solo-Levelings/tpu_pixel_predictor)** *(Pure C++17 Transformer Inference Engine & Raylib Visualizer):* Built a zero-dependency hardware-inspired Transformer inference engine simulating Google TPU concepts—Q8.8 fixed-point arithmetic (50% memory reduction to ~103.5 KB), 8×8 systolic array tiling, and LUT-based Softmax—for real-time 16×16 sketch autocompletion at 60 FPS.
 - **[crosstl](https://github.com/Solo-Levelings/crosstl):** Built a Python-based shader code translator with custom lexers and parsers to convert native shader languages into a universal shader representation[cite: 1].
 - **Huffman Data Compression Engine (C++):** Implemented an optimal encoding utility using Min-Priority Queues and Modern C++ OOP principles with zero memory leaks[cite: 1].
 
